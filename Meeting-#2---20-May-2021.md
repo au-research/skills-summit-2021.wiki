@@ -15,13 +15,13 @@
 * Data Skills Fellowships (awards)
 * Trainer certifications (and badging?)
 * Announcing the Australian Carpentries Consortium 
-* Examining the emerging technologies space: platforms, tools, techniques · Working towards a national skills framework with underpinning infrastructure - alignment with and/or complementary to eResearch Aust objectives
+* **Examining the emerging technologies space**: platforms, tools, techniques · Working towards a national skills framework with underpinning infrastructure - alignment with and/or complementary to eResearch Aust objectives **[Comment from AB- QQ re: alignment with or complementary to eResearch objectives]**
 * (Meta-objective) Set the agenda for the skills summit space - review achievements and challenges of the past year and set goals and actions for next year.
 * Other?
 
 ## Skills/training themes for inspiring abstract/presentation submissions
 * Community – codesign, codelivery, cross-cutting skills/training challenges for research organisations and how CoPs can help 
-* We've heard a lot about the health of our nation (social, economic, COVID safety, etc.) over the course of the COVID pandemic, but what's been the fall out for our universities and research organisations, and skills training communities? There will be positives and negatives. This is also likely to be a very sensitive topic and quite political for some, so it would need to be approached with caution. However, I'm genuinely interested to know.
+* We've heard a lot about the health of our nation (social, economic, COVID safety, etc.) over the course of the COVID pandemic, but what's been the fall out for our universities and research organisations, and skills training communities? There will be positives and negatives. This is also likely to be a very sensitive topic and quite political for some, so it would need to be approached with caution. However, I'm genuinely interested to know. **[Comment from AB - Maybe focusing on the resiliency of the Community, how do we support each other / what tangibles are there as outcomes? We're not out of the woods w/global viruses/financial crises, etc. How do we continue to evolve and change?.]**
 * How are we growing our communities in online spaces? Are these communities fragile, robust or somewhere inbetween? What does success look like?
 * Tech skills needed for emerging data-intensive research methodologies? Are we developing the right mix of skills trainers?
 * Skills frameworks - from fragmented to a meaningful whole (yes, very aspirational!)
@@ -48,8 +48,8 @@ Options:
 
 ## Program structure for the single Skills Summit day
 * Keynote speaker for opening session?
-* Skills Summit 2020 Working groups’ report back - Highlight working groups’ achievements/progress 
-* Big news items for skills/training communities, e.g. Carpentries consortium
+* Skills Summit 2020 Working groups’ report back - Highlight working groups’ achievements/progress **[Comment from KU - Video of report back and distributed prior to the SS day. The actual session on the day is for discussion and decision making]**
+* Big news items for skills/training communities, e.g. Carpentries consortium **[Comment from KU - for breakfast session - Zoom for only five minutes for big news items - then open to (in room) discussion]**
 * Working meetings - active participation/decision making - possibly what do we want to continue to tackle, other challenges we may want to address
 * Next year’s objectives
 * Networking session - what platform should we use?
