@@ -77,6 +77,7 @@ The conference will use the OnAir platform same as 2020. Based on feedback from 
  
 ## ARDC Skills Summit  
 https://docs.google.com/spreadsheets/d/1WstJnLv1LQZ9fSgcOrq3j9IPzDdarcJD18ikfVhxGf8/edit?usp=sharing 
+
 The ARDC Skills Summit will be incorporated in the conference program.
 At this stage the Skills Summit is scheduled to run on a separate whole-day stream on Wednesday, with similar streams running on Tuesday/Thursday to encourage day registrations. There is also the option to conduct a workshop in the previous or following week.
 I asked the question as to whether there would be other streams run on the Wednesday and highlighted that many of the skills trainer community attend eRAU and are interested in not only the skills stream but more generally other eResearch streams. Setting up the dilemma of whether they attend the Summit or attend other streams. The answer was that eRAU intended to run other streams on the Wednesday in parallel with the Skills Summit. I've suggested that if workshops aren't going to be run on the Monday and Friday that the Skills Summit could be held on one of these days and that eRAU could then have the Wednesday back to run their normal presentation streams. What does everyone think about this?
